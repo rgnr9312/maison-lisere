@@ -1,0 +1,27 @@
+{
+  "lisere/hero": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "lisere/cabosse": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "lisere/feu": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "lisere/temperage": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  },
+  "lisere/cassure": {
+    "desktop": 150,
+    "mobile": 75,
+    "placeholder": false
+  }
+}

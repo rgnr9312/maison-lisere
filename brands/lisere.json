@@ -1,0 +1,279 @@
+{
+  "slug": "lisere",
+  "name": "Maison Liséré",
+  "tagline": "Chocolats de grands crus, travaillés à la main à Paris.",
+  "theme": "porcelaine",
+  "palette": {},
+  "fonts": {},
+  "kind": "chocolat",
+  "currency": "€",
+  "disclaimer": { "enabled": false, "agency": "Studio Démo" },
+  "sound": { "enabled": true },
+  "nav": {
+    "links": [
+      { "label": "Origine", "target": "cabosse" },
+      { "label": "Tempérage", "target": "temperage" },
+      { "label": "Arômes", "target": "roue" },
+      { "label": "Collection", "target": "gamme" }
+    ],
+    "shop": "Boutique"
+  },
+  "stats": [
+    { "label": "Cacao", "value": 72, "unit": "%", "decimals": 0 },
+    { "label": "Conchage", "value": 72, "unit": "h", "decimals": 0 },
+    { "label": "Cristallisation", "value": 31, "unit": "°C", "decimals": 0 }
+  ],
+  "scenes": {
+    "hero": {
+      "label": "Accueil",
+      "sequence": "lisere/hero",
+      "scrollLength": 2,
+      "eyebrow": "Maison de chocolat · Paris",
+      "title": "Regardez. / Cassez. / *Laissez fondre.*",
+      "body": "Une dégustation se fait en trois temps. Nous avons dessiné chaque bonbon pour qu'aucun ne se presse.",
+      "ctaPrimary": "Découvrir la collection",
+      "ctaSecondary": "Trouver mon chocolat"
+    },
+    "cabosse": {
+      "label": "Cabosse",
+      "sequence": "lisere/cabosse",
+      "scrollLength": 2.4,
+      "eyebrow": "L'origine",
+      "title": "Tout commence / *dans une pulpe blanche.*",
+      "body": "Sous l'écorce, une trentaine de fèves dorment dans une chair sucrée. Six jours de fermentation sous feuilles de bananier leur donnent leurs premiers arômes.",
+      "figure": 6,
+      "figureUnit": "jours",
+      "figureLabel": "de fermentation",
+      "region": "Pérou · Vallée de Piura",
+      "farm": "Coopérative Las Lomas",
+      "coords": "5°12′S · 80°37′O"
+    },
+    "feu": {
+      "label": "Feu doux",
+      "sequence": "lisere/feu",
+      "scrollLength": 2.4,
+      "eyebrow": "Le feu doux",
+      "title": "La fève devient / *une soie.*",
+      "body": "Torréfiées à basse température, concassées, puis broyées sur pierre pendant trois jours. Le grain disparaît ; il ne reste que la longueur.",
+      "steps": [
+        { "label": "Torréfaction", "value": "128 °C" },
+        { "label": "Concassage", "value": "Éclats de 2 mm" },
+        { "label": "Broyage sur pierre", "value": "72 heures" },
+        { "label": "Repos", "value": "3 semaines" }
+      ]
+    },
+    "temperage": {
+      "label": "Tempérage",
+      "sequence": "lisere/temperage",
+      "scrollLength": 2.8,
+      "eyebrow": "Le tempérage",
+      "title": "Trois températures, / *un seul éclat.*",
+      "body": "On fond à 50 °C, on refroidit sur le marbre, on remonte d'un souffle. Les cristaux s'alignent : la surface devient un miroir.",
+      "curve": [
+        { "t": 50, "label": "Fonte" },
+        { "t": 27, "label": "Marbre" },
+        { "t": 31, "label": "Cristal" }
+      ],
+      "unit": "°C"
+    },
+    "cassure": {
+      "label": "Cassure",
+      "sequence": "lisere/cassure",
+      "scrollLength": 2.4,
+      "eyebrow": "La cassure",
+      "title": "Un bon chocolat / *s'entend.*",
+      "body": "Un claquement sec, une tranche satinée, aucune miette inutile. C'est la preuve d'un tempérage juste.",
+      "snap": "Clac.",
+      "hotspots": [
+        { "label": "Cassure satinée", "x": 72, "y": 46, "side": "left" },
+        { "label": "Éclats nets", "x": 60, "y": 70, "side": "left" }
+      ]
+    },
+    "roue": {
+      "label": "Arômes",
+      "eyebrow": "La roue des arômes",
+      "title": "Ce que la fève / *raconte.*",
+      "body": "Dix notes, cinq familles. Choisissez-en une : la roue désigne les créations qui la portent."
+    },
+    "rituel": {
+      "label": "Rituel",
+      "eyebrow": "Le rituel",
+      "title": "Quel chocolat / *pour quel moment ?*",
+      "body": "Trois questions. Nous choisissons pour vous.",
+      "questions": [
+        {
+          "id": "moment",
+          "title": "Pour qui est-ce ?",
+          "options": [
+            { "tag": "seul", "label": "Pour moi", "hint": "Une dégustation lente, seul" },
+            { "tag": "cadeau", "label": "À offrir", "hint": "Un écrin qui se garde" },
+            { "tag": "table", "label": "Pour la table", "hint": "À partager au dessert" }
+          ]
+        },
+        {
+          "id": "accord",
+          "title": "Avec quoi ?",
+          "options": [
+            { "tag": "nature", "label": "Rien", "hint": "Le chocolat seul, à température" },
+            { "tag": "vin", "label": "Un vin", "hint": "Un rouge doux ou un vin muté" },
+            { "tag": "cafe", "label": "Un café", "hint": "Un espresso court, sans sucre" }
+          ]
+        },
+        {
+          "id": "gout",
+          "title": "Quelle humeur ?",
+          "options": [
+            { "tag": "intense", "label": "Intense", "hint": "Torréfié, boisé, long" },
+            { "tag": "fruite", "label": "Fruitée", "hint": "Framboise, agrumes, vif" },
+            { "tag": "doux", "label": "Douce", "hint": "Lacté, praliné, rond" }
+          ]
+        }
+      ],
+      "resultEyebrow": "Notre conseil",
+      "addToCart": "Ajouter au panier",
+      "restart": "Recommencer"
+    },
+    "gamme": {
+      "label": "Collection",
+      "eyebrow": "La collection",
+      "title": "Tablettes, bonbons / *et écrins.*",
+      "body": "Tout est moulé, enrobé et emballé à la main dans notre atelier, par lots de quelques centaines de pièces.",
+      "addToCart": "Ajouter au panier",
+      "giftId": "ecrin-lisere",
+      "giftEyebrow": "À offrir",
+      "giftTitle": "L'écrin / *des fêtes.*",
+      "giftBody": "Vingt-quatre bonbons, un ruban de soie framboise, une carte écrite à la main. Pour Noël, Pâques ou vos clients : nous gravons le couvercle à votre nom."
+    },
+    "final": {
+      "label": "Maison",
+      "eyebrow": "La maison",
+      "title": "La porte de l'atelier / *est ouverte.*",
+      "body": "Une lettre par saison : les nouvelles origines, les créations éphémères, les ateliers de dégustation. Rien d'autre.",
+      "newsletterLabel": "Votre e-mail",
+      "newsletterCta": "Recevoir la lettre",
+      "newsletterDone": "Merci. Nous vous écrirons à la prochaine saison."
+    }
+  },
+  "aromas": [
+    { "id": "framboise", "label": "Framboise", "family": "Fruité", "color": "#C2546A" },
+    { "id": "agrumes", "label": "Zeste d'agrumes", "family": "Fruité", "color": "#D9A441" },
+    { "id": "fleur-oranger", "label": "Fleur d'oranger", "family": "Floral", "color": "#E3CFA4" },
+    { "id": "jasmin", "label": "Jasmin", "family": "Floral", "color": "#D8D2B8" },
+    { "id": "pain-grille", "label": "Pain grillé", "family": "Torréfié", "color": "#A77446" },
+    { "id": "cafe", "label": "Café", "family": "Torréfié", "color": "#5E3A26" },
+    { "id": "poivre", "label": "Poivre de Timut", "family": "Épicé", "color": "#8A6B5A" },
+    { "id": "tonka", "label": "Fève tonka", "family": "Épicé", "color": "#B58B5E" },
+    { "id": "cedre", "label": "Cèdre", "family": "Boisé", "color": "#7D6A4B" },
+    { "id": "praline", "label": "Praliné", "family": "Boisé", "color": "#C08D5C" }
+  ],
+  "products": [
+    {
+      "id": "piura-72",
+      "name": "Piura 72 %",
+      "category": "tablette",
+      "cacao": 72,
+      "origin": "Pérou · Vallée de Piura",
+      "tasting": "Une attaque de framboise mûre, puis des agrumes confits et une longue fin de pain grillé.",
+      "notes": ["framboise", "agrumes", "pain-grille"],
+      "details": [
+        { "label": "Cacao", "value": "72 %" },
+        { "label": "Conchage", "value": "72 h" },
+        { "label": "Fève", "value": "Criollo blanc" }
+      ],
+      "price": 9.5,
+      "weight": "70 g",
+      "image": "packs/lisere-piura-72.webp",
+      "ambient": "#6B2A1A",
+      "tags": ["seul", "vin", "fruite"]
+    },
+    {
+      "id": "nuit-de-cedre",
+      "name": "Nuit de Cèdre 85 %",
+      "category": "tablette",
+      "cacao": 85,
+      "origin": "Madagascar · Sambirano",
+      "tasting": "Dense et sec : café serré, cèdre, un grain de poivre de Timut qui s'éveille en fin de bouche.",
+      "notes": ["cafe", "cedre", "poivre"],
+      "details": [
+        { "label": "Cacao", "value": "85 %" },
+        { "label": "Conchage", "value": "96 h" },
+        { "label": "Fève", "value": "Trinitario" }
+      ],
+      "price": 10.5,
+      "weight": "70 g",
+      "image": "packs/lisere-nuit-de-cedre.webp",
+      "ambient": "#2E2A22",
+      "tags": ["seul", "cafe", "intense"]
+    },
+    {
+      "id": "pralines-tonka",
+      "name": "Bonbons Tonka",
+      "category": "bonbons",
+      "origin": "Praliné maison · noisettes du Piémont",
+      "tasting": "Seize bonbons : un praliné à l'ancienne, une ganache à la fève tonka, une coque fine qui craque.",
+      "notes": ["praline", "tonka", "fleur-oranger"],
+      "details": [
+        { "label": "Pièces", "value": "16" },
+        { "label": "Enrobage", "value": "Noir 64 %" },
+        { "label": "À déguster", "value": "Sous 3 semaines" }
+      ],
+      "price": 28,
+      "weight": "160 g",
+      "image": "packs/lisere-pralines-tonka.webp",
+      "ambient": "#8C5A2E",
+      "tags": ["table", "cafe", "doux"]
+    },
+    {
+      "id": "ecrin-lisere",
+      "name": "L'Écrin Liséré",
+      "category": "coffret",
+      "occasions": ["Noël", "Pâques", "Entreprises"],
+      "origin": "Assortiment de la maison",
+      "tasting": "Vingt-quatre bonbons, du plus fruité au plus torréfié : une dégustation entière, dans l'ordre.",
+      "notes": ["framboise", "jasmin", "praline", "cafe"],
+      "details": [
+        { "label": "Pièces", "value": "24" },
+        { "label": "Ruban", "value": "Soie framboise" },
+        { "label": "Gravure", "value": "Sur demande" }
+      ],
+      "price": 64,
+      "weight": "240 g",
+      "image": "packs/lisere-ecrin-lisere.webp",
+      "ambient": "#9A2C22",
+      "tags": ["cadeau", "vin", "fruite", "doux"]
+    },
+    {
+      "id": "jasmin-lacte",
+      "name": "Lacté Jasmin 48 %",
+      "category": "tablette",
+      "cacao": 48,
+      "origin": "Équateur · Esmeraldas",
+      "tasting": "Un lait de foin frais, infusé de jasmin : rond, floral, à peine sucré.",
+      "notes": ["jasmin", "fleur-oranger", "tonka"],
+      "details": [
+        { "label": "Cacao", "value": "48 %" },
+        { "label": "Lait", "value": "De pâturage" },
+        { "label": "Fève", "value": "Nacional" }
+      ],
+      "price": 9,
+      "weight": "70 g",
+      "image": "packs/lisere-jasmin-lacte.webp",
+      "ambient": "#C9A47A",
+      "tags": ["table", "nature", "doux"]
+    }
+  ],
+  "shop": {
+    "name": "Maison Liséré · L'atelier",
+    "address": ["9, passage des Verriers", "75003 Paris"],
+    "hours": [
+      { "days": "Mardi – samedi", "hours": "10 h – 19 h" },
+      { "days": "Dimanche", "hours": "10 h – 13 h" },
+      { "days": "Lundi", "hours": "Fermé" }
+    ],
+    "note": "Tempérage visible depuis la boutique, le matin. Ateliers de dégustation le samedi."
+  },
+  "links": {
+    "instagram": "#",
+    "email": "atelier@maison-lisere.exemple.fr"
+  }
+}
